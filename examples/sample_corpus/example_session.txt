@@ -1,0 +1,9 @@
+This is a small example text file you can use to test Cognitive Crowbar.
+
+You can add several paragraphs of mixed writing here. For example, a short
+journal-style entry, followed by a more structured explanation, and perhaps a
+fragment of a conversation.
+
+Crowbar will split this file into chunks, compute simple metrics, and select a
+few as examples. You can then run the 'reflect' and 'summarize' commands on the
+generated profile to see how the outputs look.

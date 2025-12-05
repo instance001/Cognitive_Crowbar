@@ -1,0 +1,14 @@
+{
+  "he_01": {
+    "bucket": "high_entropy_examples",
+    "felt_anything": "yes",
+    "description": "Feels like my attention is jumping between several things at once, but still in a useful way, like scanning across a whiteboard.",
+    "valence": "help"
+  },
+  "le_01": {
+    "bucket": "low_entropy_examples",
+    "felt_anything": "yes",
+    "description": "Calm, focused state where I am just explaining one idea clearly, almost like reading out loud to myself.",
+    "valence": "help"
+  }
+}

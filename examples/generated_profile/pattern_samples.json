@@ -1,0 +1,29 @@
+{
+  "high_entropy_examples": [
+    {
+      "id": "he_01",
+      "source_file": "examples/sample_corpus/example_session.txt",
+      "text": "You can add several paragraphs of mixed writing here. For example, a short journal-style entry, followed by a more structured explanation, and perhaps a fragment of a conversation.\n\nCrowbar will split this file into chunks, compute simple metrics, and select a few as examples.",
+      "metrics": {
+        "length_chars": 276,
+        "word_count": 46,
+        "unique_words": 38,
+        "type_token_ratio": 0.8260869565217391
+      }
+    }
+  ],
+  "low_entropy_examples": [
+    {
+      "id": "le_01",
+      "source_file": "examples/sample_corpus/example_session.txt",
+      "text": "This is a small example text file you can use to test Cognitive Crowbar.",
+      "metrics": {
+        "length_chars": 82,
+        "word_count": 14,
+        "unique_words": 13,
+        "type_token_ratio": 0.9285714285714286
+      }
+    }
+  ],
+  "transition_examples": []
+}
