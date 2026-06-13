@@ -6,6 +6,11 @@
 ![Dependencies](https://img.shields.io/badge/Dependencies-StdLib_only-informational)
 ![Platform](https://img.shields.io/badge/Platform-CLI-lightblue)
 
+Work continues at:
+https://github.com/instance001/entropy-folding-eureka-cascade-hypothesis
+and
+https://github.com/instance001/entropy-folding-cross-domain-signal-atlas
+
 Cognitive Crowbar is a \*\*local, text-based reflection tool\*\* that helps users explore structural patterns in their own writing and record self-authored descriptions of how different states of thinking feel.
 
 
