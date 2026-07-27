@@ -39,6 +39,30 @@ it works with text patterns and user-provided descriptions, nothing else.
 
 ---
 
+## Reflection Flow Map
+
+```mermaid
+flowchart TB
+    corpus["User text folder<br/>.txt / .md writing samples"] --> init["init<br/>mechanical pattern sampling"]
+    init --> chunks["Text chunks<br/>temporary processing"]
+    chunks --> metrics["Simple visible metrics<br/>length, word count, variety"]
+    metrics --> samples["pattern_samples.json<br/>selected high/low variety examples"]
+
+    samples --> reflect["reflect<br/>guided optional questions"]
+    user["User<br/>only source of interpretation"] --> reflect
+    reflect --> notes["introspective_notes.json<br/>self-authored descriptions"]
+
+    notes --> summarize["summarize<br/>basic term extraction"]
+    summarize --> mechanisms["mechanisms.json<br/>common user-provided terms"]
+    summarize --> profile["Profile README<br/>human-readable summary"]
+
+    guardrails["Safety boundary<br/>no diagnosis, no labels,<br/>no AI, no external service"] -. applies to .-> init
+    guardrails -. applies to .-> reflect
+    guardrails -. applies to .-> summarize
+
+    profile --> user
+```
+
 
 
 \## Key Properties
